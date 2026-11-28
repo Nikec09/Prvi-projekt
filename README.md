@@ -1,9 +1,8 @@
-
 # 🚀 Moj prvi GitHub projekt
 
 ## 📌 O projektu
 To je moj prvi projekt na GitHubu.
-Ustvaril sem ga za šolsko nalogo pri predmetu računalništvo.
+Ustvaril sem ga za šolsko nalogo pri predmetu RPS(Računalniški produkti in storitve).
 Namen projekta je spoznati delovanje GitHuba.
 
 ## 📚 Kaj sem se naučil?
