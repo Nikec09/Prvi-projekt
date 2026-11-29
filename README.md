@@ -12,7 +12,7 @@ Namen projekta je spoznati delovanje GitHuba.
 - Kako uporabljati GitHub.
 
 ## 😁 Zanimivost o meni
-Rad igram nogomet in se učim novih stvari o računalnikih.
+Rad igram nogomet⚽ in se učim novih stvari o računalnikih.
 
 ## 👨‍💻 Avtor
 Nik Kodelja
